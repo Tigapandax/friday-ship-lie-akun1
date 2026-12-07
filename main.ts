@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const MAX = 140;
 const ENTRY =
-  "I already told the client it's live, so deploying now is just making my earlier message true.";
+  "I already told the client it's live, so deploying now is just making my earlier message honest.";
 
 function validate(text: string): void {
   if (typeof text !== "string" || text.trim().length === 0) throw new Error("entry must be non-empty text");
